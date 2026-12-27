@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    ports:
+      - "${HOST_PORT:-8000}:8000"
+    environment:
+      DIRECTORY_URL: ${DIRECTORY_URL:-https://hospital-directory.onrender.com}
+      MAX_CONCURRENT_REQUESTS: ${MAX_CONCURRENT_REQUESTS:-10}
